@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Critterholm: jogo aconchegante, grátis e offline para Android</title>
+<meta name="description" content="Construa sua vila, crie pets e vença chefões engraçados. Grátis, sem anúncios e sem internet. Um jogo para Android.">
+<link rel="canonical" href="https://critterholm.github.io/pt/">
+<link rel="alternate" hreflang="es" href="https://critterholm.github.io/es/">
+<link rel="alternate" hreflang="en" href="https://critterholm.github.io/">
+<link rel="alternate" hreflang="fr" href="https://critterholm.github.io/fr/">
+<link rel="alternate" hreflang="pt" href="https://critterholm.github.io/pt/">
+<link rel="alternate" hreflang="x-default" href="https://critterholm.github.io/">
+<link rel="icon" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<meta name="theme-color" content="#3fa7ea">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Critterholm">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://critterholm.github.io/pt/">
+<meta property="og:title" content="Critterholm: jogo aconchegante, grátis e offline para Android">
+<meta property="og:description" content="Construa sua vila, crie pets e vença chefões engraçados. Grátis, sem anúncios e sem internet. Um jogo para Android.">
+<meta property="og:image" content="https://critterholm.github.io/img/banner.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<style>@font-face{font-family:"Baloo 2";font-weight:400 800;font-display:swap;src:url(../font/baloo2-1.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:200 1000;font-display:swap;src:url(../font/nunito-2.woff2) format("woff2")}
+:root{color-scheme:light;--ink:#3a2417;--soft:#6b5244;--cream:#fff6e3;--orange:#ee6a2c;--green:#2f7a3b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:600 17px/1.55 Nunito,system-ui,sans-serif}
+header{background:linear-gradient(#3fa7ea,#7cc8f3 62%,#4fae4a 76%,#3f9a3f)}
+.hero{display:block;width:100%;height:auto;max-width:1400px;margin:0 auto}
+@media(min-width:1401px){.hero{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px 12px;background:#3fa7ea}
+nav a{color:#fff;font-weight:800;font-size:15px;text-decoration:none;padding:8px 14px;border-radius:99px}
+nav a[aria-current]{background:#fff;color:#1f5f8f}
+main{max-width:1000px;margin:0 auto;padding:26px 20px 8px}
+h1,h2,.b,dt,.soon,.tags li,footer p:first-child{font-family:"Baloo 2",system-ui,sans-serif}
+h1{font-size:clamp(30px,7.4vw,46px);line-height:1.08;font-weight:800;margin:0 0 12px;text-wrap:balance}
+h2{font-size:27px;line-height:1.15;font-weight:800;margin:38px 0 12px;text-wrap:balance}
+p{margin:0 0 14px}
+.two{display:grid;gap:28px;align-items:center}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0}
+.tags li{background:#d9f2cf;color:#23602d;font-weight:800;font-size:17px;line-height:1.2;padding:8px 15px 6px;border-radius:99px}
+.soon{font-weight:800;font-size:22px;line-height:1.2;color:#b8430f;margin-bottom:12px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.b{display:inline-block;font-weight:800;font-size:18px;line-height:1.2;color:#fff;text-decoration:none;padding:13px 20px 11px;border-radius:16px;box-shadow:0 4px 0 rgba(58,36,23,.35)}
+.b:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(58,36,23,.35)}
+.red{background:#c9302c}.dark{background:#2b2430}.gold{background:#ffd95e;color:var(--ink)}
+.phone{width:min(270px,72vw);margin:0 auto;border:9px solid var(--ink);border-radius:34px;overflow:hidden;background:var(--ink);box-shadow:0 12px 30px rgba(58,36,23,.22)}
+.phone video{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -20px;padding:4px 20px 14px}
+.strip img{flex:none;width:200px;height:auto;border-radius:18px;scroll-snap-align:center;box-shadow:0 4px 12px rgba(58,36,23,.18)}
+.test{background:var(--green);color:#fff;border-radius:26px;padding:26px 22px 14px;margin-top:34px}
+.test h2{margin:0 0 8px}
+.small{font-size:15px;opacity:.92}
+dl{margin:0;display:grid;gap:12px}
+dl div{background:#fff;border-radius:18px;padding:15px 18px 14px;box-shadow:0 2px 0 rgba(58,36,23,.1)}
+dt{font-weight:800;font-size:19px;line-height:1.25}
+dd{margin:2px 0 0;color:var(--soft)}
+footer{text-align:center;padding:30px 20px 44px;color:var(--soft)}
+footer p{margin:0 0 6px}footer p:first-child{font-weight:800;font-size:18px;color:var(--ink)}
+a{color:#1f5f8f}
+:focus-visible{outline:3px solid #1f5f8f;outline-offset:3px;border-radius:12px}
+@media(min-width:760px){main{padding-top:40px}.two{grid-template-columns:1.25fr .9fr;gap:44px}dl{grid-template-columns:1fr 1fr}.strip img{width:226px}.test{padding:34px 36px 20px}}
+/* four languages on one line, also on small phones */
+@media(max-width:480px){nav{gap:2px;padding:8px 6px}nav a{padding-inline:9px;font-size:15.5px}}
+@media(max-width:350px){nav{gap:0}nav a{padding-inline:7px;font-size:14px}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Idioma"><a href="../es/" lang="es" hreflang="es">Español</a><a href="../?en" lang="en" hreflang="en">English</a><a href="./" lang="pt" hreflang="pt" aria-current="page">Português</a><a href="../fr/" lang="fr" hreflang="fr">Français</a></nav>
+<picture><source srcset="../img/banner.webp" type="image/webp"><img class="hero" src="../img/banner.jpg" width="1024" height="500" alt="Critterholm"></picture></header>
+<main>
+<div class="two"><section class="say"><h1>Construa sua vila, crie pets e vença chefões engraçados</h1>
+<p>Critterholm é um jogo aconchegante para Android. Você começa com uma casinha e termina com uma vila inteira cheia de amigos.</p>
+<ul class="tags"><li>Grátis</li><li>Sem anúncios</li><li>Sem internet</li></ul>
+<p class="soon">Um jogo para Android</p>
+<p class="btns"><a class="b red" href="https://www.youtube.com/@critterholm">Vídeos no YouTube</a><a class="b dark" href="https://www.tiktok.com/@critterholm">Vídeos no TikTok</a></p></section>
+<div class="phone"><video src="../img/town-pt.mp4" poster="../img/town-pt.jpg" width="540" height="960" autoplay muted loop playsinline controls preload="metadata" aria-label="Vídeo do jogo: de uma casinha a um palácio"></video></div></div>
+<h2>O jogo é assim</h2>
+<div class="strip" tabindex="0" role="group" aria-label="O jogo é assim"><img src="../img/town-pt.webp" width="432" height="768" loading="lazy" alt="Uma vilazinha com um palácio dourado"><img src="../img/boss-pt.webp" width="432" height="768" loading="lazy" alt="Uma luta contra uma coruja com coroa"><img src="../img/pet-pt.webp" width="432" height="768" loading="lazy" alt="Um dragão que acabou de crescer"><img src="../img/home-pt.webp" width="432" height="768" loading="lazy" alt="Uma casa cheia de móveis"><img src="../img/world-pt.webp" width="432" height="768" loading="lazy" alt="Um deserto com palmeiras"><img src="../img/sky-pt.webp" width="432" height="768" loading="lazy" alt="Uma baleia no meio das nuvens"><img src="../img/palace-pt.webp" width="432" height="768" loading="lazy" alt="Um palácio no fundo do mar"><img src="../img/egg-pt.webp" width="432" height="768" loading="lazy" alt="Um ovo surpresa"></div>
+<section class="test"><h2>Achou uma frase estranha?</h2><p>Critterholm acabou de aprender português. Se alguma frase soar esquisita, escreva para a gente. Só usamos seu e-mail para responder.</p><p><a class="b gold" href="mailto:critterholm@gmail.com?subject=Critterholm%20em%20portugu%C3%AAs&body=Oi%21%20Esta%20frase%20soa%20estranha%3A%20">Escrever para a gente</a></p><p class="small">critterholm@gmail.com</p></section>
+<h2>Perguntas</h2>
+<dl><div><dt>É grátis?</dt><dd>Sim. Não tem anúncios e não tem nada para comprar. Mais para a frente talvez venha uma expansão opcional.</dd></div><div><dt>Funciona sem internet?</dt><dd>Sim. Depois de instalar, dá para jogar no avião, no ônibus ou na casa da sua avó.</dd></div><div><dt>Já dá para baixar no Brasil?</dt><dd>Ainda não. O jogo sai primeiro em outros países. Avisamos no YouTube e no TikTok.</dd></div><div><dt>Vocês guardam meus dados?</dt><dd>Não. Seu jogo fica no seu celular.</dd></div></dl>
+</main>
+<footer><p>Feito por Juggerlady</p><p><a href="../privacy.html#pt">Política de privacidade</a> · <a href="mailto:critterholm@gmail.com">critterholm@gmail.com</a></p></footer>
+<script>try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelector("video").pause();}catch(e){}</script>
+</body>
+</html>
